@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RecipeBox — Головна</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1><a href="index.html">RecipeBox</a></h1>
+        <nav>
+            <a href="index.html">Головна</a>
+            <a href="#recipes">Рецепти</a>
+            <a href="#add-recipe">Додати рецепт</a>
+            <a href="about.html">Про проєкт</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <section id="intro">
+            <h2>Ваша особиста книга рецептів</h2>
+            <p>Зберігайте улюблені страви, шукайте їх за інгредієнтами та складайте список покупок в одному місці.</p>
+            <img src="https://placehold.co/1000x300/2f80ed/ffffff?text=RecipeBox" alt="Банер RecipeBox" width="1000" height="300">
+            <p>Детальний опис предметної галузі та бізнес-логіки читайте на сторінці
+                <a href="about.html">«Про проєкт»</a>.</p>
+        </section>
+
+        <section id="recipes">
+            <h2>Мої рецепти</h2>
+
+            <div class="filter">
+                <input type="radio" name="cat" id="cat-all" checked>
+                <label class="pill" for="cat-all">Усі</label>
+                <input type="radio" name="cat" id="cat-breakfast">
+                <label class="pill" for="cat-breakfast">Сніданок</label>
+                <input type="radio" name="cat" id="cat-lunch">
+                <label class="pill" for="cat-lunch">Обід</label>
+                <input type="radio" name="cat" id="cat-dinner">
+                <label class="pill" for="cat-dinner">Вечеря</label>
+                <input type="radio" name="cat" id="cat-dessert">
+                <label class="pill" for="cat-dessert">Десерт</label>
+
+                <div class="cards">
+                    <article class="card lunch">
+                        <img src="https://placehold.co/400x260/5aa0f2/ffffff?text=Борщ" alt="Борщ" width="400" height="260">
+                        <input type="checkbox" class="fav" id="fav1" checked>
+                        <h3>Борщ</h3>
+                        <p>Обід &middot; 90 хв</p>
+                    </article>
+                    <article class="card breakfast">
+                        <img src="https://placehold.co/400x260/4f9bf0/ffffff?text=Сирники" alt="Сирники" width="400" height="260">
+                        <input type="checkbox" class="fav" id="fav2" checked>
+                        <h3>Сирники</h3>
+                        <p>Сніданок &middot; 30 хв</p>
+                    </article>
+                    <article class="card dessert">
+                        <img src="https://placehold.co/400x260/7fb5f5/ffffff?text=Шарлотка" alt="Шарлотка" width="400" height="260">
+                        <input type="checkbox" class="fav" id="fav3">
+                        <h3>Шарлотка</h3>
+                        <p>Десерт &middot; 60 хв</p>
+                    </article>
+                    <article class="card dinner">
+                        <img src="https://placehold.co/400x260/9cc9f9/ffffff?text=Карбонара" alt="Паста карбонара" width="400" height="260">
+                        <input type="checkbox" class="fav" id="fav4">
+                        <h3>Паста карбонара</h3>
+                        <p>Вечеря &middot; 25 хв</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="table">
+            <h2>Таблиця рецептів</h2>
+            <table>
+                <caption>Колекція рецептів користувача</caption>
+                <thead>
+                    <tr>
+                        <th>№</th>
+                        <th>Назва</th>
+                        <th>Категорія</th>
+                        <th>Час приготування</th>
+                        <th>Порцій</th>
+                        <th>Улюблений</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>1</td>
+                        <td>Борщ</td>
+                        <td>Обід</td>
+                        <td>90 хв</td>
+                        <td>6</td>
+                        <td>Так</td>
+                    </tr>
+                    <tr>
+                        <td>2</td>
+                        <td>Сирники</td>
+                        <td>Сніданок</td>
+                        <td>30 хв</td>
+                        <td>4</td>
+                        <td>Так</td>
+                    </tr>
+                    <tr>
+                        <td>3</td>
+                        <td>Шарлотка</td>
+                        <td>Десерт</td>
+                        <td>60 хв</td>
+                        <td>8</td>
+                        <td>Ні</td>
+                    </tr>
+                    <tr>
+                        <td>4</td>
+                        <td>Паста карбонара</td>
+                        <td>Вечеря</td>
+                        <td>25 хв</td>
+                        <td>2</td>
+                        <td>Ні</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section id="example">
+            <h2>Приклад рецепта: Сирники</h2>
+
+            <h3>Інгредієнти</h3>
+            <ul>
+                <li>Сир кисломолочний — 500 г</li>
+                <li>Яйце — 1 шт.</li>
+                <li>Борошно — 4 ст. ложки</li>
+                <li>Цукор — 2 ст. ложки</li>
+                <li>Олія для смаження</li>
+            </ul>
+
+            <h3>Приготування</h3>
+            <ol>
+                <li>Розімніть сир виделкою.</li>
+                <li>Додайте яйце, цукор і борошно, замісіть тісто.</li>
+                <li>Сформуйте невеликі коржики.</li>
+                <li>Обсмажте з обох боків до золотистої скоринки.</li>
+            </ol>
+        </section>
+
+        <section id="add-recipe">
+            <h2>Додати рецепт</h2>
+            <form action="#" method="post">
+                <label for="title">Назва рецепта</label>
+                <input type="text" id="title" name="title" placeholder="Наприклад, Борщ" required>
+
+                <label for="category">Категорія</label>
+                <select id="category" name="category">
+                    <option value="breakfast">Сніданок</option>
+                    <option value="lunch">Обід</option>
+                    <option value="dinner">Вечеря</option>
+                    <option value="dessert">Десерт</option>
+                </select>
+
+                <label for="time">Час приготування (хв)</label>
+                <input type="number" id="time" name="time" min="1" value="30">
+
+                <label for="servings">Кількість порцій</label>
+                <input type="number" id="servings" name="servings" min="1" value="4">
+
+                <label for="ingredients">Інгредієнти</label>
+                <textarea id="ingredients" name="ingredients" rows="4" placeholder="Кожен інгредієнт з нового рядка"></textarea>
+
+                <label for="steps">Кроки приготування</label>
+                <textarea id="steps" name="steps" rows="4"></textarea>
+
+                <label for="photo">Фото страви</label>
+                <input type="file" id="photo" name="photo" accept="image/*">
+
+                <label class="checkbox-row">
+                    <input type="checkbox" name="favorite"> Додати до улюблених
+                </label>
+
+                <button type="submit">Зберегти</button>
+                <button type="reset">Скасувати</button>
+            </form>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 RecipeBox. Проєктування веб-застосувань</p>
+    </footer>
+
+</body>
+</html>
